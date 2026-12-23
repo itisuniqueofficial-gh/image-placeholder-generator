@@ -1,0 +1,22 @@
+{
+  "name": "image-placeholder-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-performance, open-source image placeholder generator and developer API powered by Cloudflare Workers.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/index.js && node --check src/router.js && node --check src/config/site.js && node --check src/config/limits.js && node --check src/core/validate.js && node --check src/core/svg.js && node --check src/core/text.js && node --check src/core/color.js && node --check src/utils/escape.js && node --check src/utils/url.js && node --check src/utils/cache.js && node --check src/utils/http.js && node --check src/api/generate.js && node --check src/pages/layout.js && node --check src/pages/home.js && node --check src/pages/docs.js && node --check src/pages/api-page.js && node --check src/pages/examples.js && node --check src/pages/presets.js && node --check src/pages/guides/index.js && node --check src/pages/guides/content.js && node --check src/pages/sitemap.js",
+    "test": "node --test",
+    "bench": "node scripts/benchmark.js",
+    "ci": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "wrangler": "^4.36.0"
+  }
+}

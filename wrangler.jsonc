@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "image-placeholder-generator",
+  "main": "src/index.js",
+  "compatibility_date": "2026-03-01",
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": {
+    "enabled": true
+  }
+  // Custom domain (configure in Cloudflare dashboard or via routes when authorized):
+  // "routes": [
+  //   { "pattern": "img.itisuniqueofficial.com/*", "zone_name": "itisuniqueofficial.com" }
+  // ]
+}
